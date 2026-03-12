@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap Sistem Informasi - Pilih.in</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6d57f8',
+                        secondary: '#c1b7ff',
+                        bgcolor: '#f3f3f3',
+                        dark: '#1f2937'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-bgcolor min-h-screen flex flex-col antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-gray-100 z-50 sticky top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-20 items-center">
+            <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                <i class="ph-fill ph-compass text-primary text-4xl mr-2"></i>
+                <span class="font-bold text-2xl tracking-tight text-primary">Pilih.in</span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="text-gray-600 hover:text-primary transition-colors">Beranda</a>
+                <a href="assessment.html" class="text-gray-600 hover:text-primary transition-colors">Tes Minat</a>
+                <a href="roadmap.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Roadmap</a>
+                <a href="dashboard.html" class="text-gray-600 hover:text-primary transition-colors">Profilku</a>
+            </div>
+            
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-gray-600 focus:outline-none p-2"><i class="ph ph-list text-3xl"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow pt-10 pb-20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header Jurusan -->
+            <div class="bg-dark rounded-3xl p-8 md:p-12 text-white shadow-xl mb-12 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full mix-blend-screen filter blur-3xl opacity-30"></div>
+                
+                <div class="relative z-10 flex flex-col md:flex-row gap-8 items-center">
+                    <div class="w-24 h-24 bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl flex items-center justify-center flex-shrink-0 border border-white border-opacity-20">
+                        <i class="ph-duotone ph-desktop text-5xl text-secondary"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-3 mb-2">
+                            <span class="bg-primary text-xs font-bold px-2 py-1 rounded-md uppercase tracking-wide">S1 / Sarjana</span>
+                            <span class="text-gray-300 text-sm">Target: 4 Tahun (8 Semester)</span>
+                        </div>
+                        <h1 class="text-3xl md:text-5xl font-extrabold mb-4">Sistem Informasi</h1>
+                        <p class="text-gray-300 leading-relaxed max-w-2xl">
+                            Mempelajari bagaimana merancang, mengembangkan, dan mengelola sistem teknologi informasi untuk mendukung proses bisnis sebuah organisasi atau perusahaan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-10 pt-8 border-t border-white border-opacity-10 grid grid-cols-2 md:grid-cols-4 gap-6 relative z-10">
+                    <div>
+                        <h4 class="text-gray-400 text-sm mb-1 uppercase tracking-wider font-semibold">Gelar</h4>
+                        <p class="font-bold text-lg">S.Kom / S.SI</p>
+                    </div>
+                    <div>
+                        <h4 class="text-gray-400 text-sm mb-1 uppercase tracking-wider font-semibold">Prospek Gaji</h4>
+                        <p class="font-bold text-lg">Rp 6 - 15 Juta/bln</p>
+                    </div>
+                    <div class="col-span-2 md:col-span-2">
+                        <h4 class="text-gray-400 text-sm mb-1 uppercase tracking-wider font-semibold">Prospek Karir Utama</h4>
+                        <div class="flex flex-wrap gap-2 mt-2">
+                            <span class="bg-gray-800 border border-gray-700 px-3 py-1 rounded-full text-xs font-medium">Data Analyst</span>
+                            <span class="bg-gray-800 border border-gray-700 px-3 py-1 rounded-full text-xs font-medium">System Analyst</span>
+                            <span class="bg-gray-800 border border-gray-700 px-3 py-1 rounded-full text-xs font-medium">IT Consultant</span>
+                            <span class="bg-gray-800 border border-gray-700 px-3 py-1 rounded-full text-xs font-medium">Product Manager</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between mb-8">
+                <h2 class="text-2xl font-bold text-dark">Peta Jalan Semester</h2>
+                <button class="text-primary font-semibold hover:bg-primary hover:bg-opacity-10 px-4 py-2 rounded-lg transition-colors flex items-center">
+                    <i class="ph-bold ph-download-simple mr-2"></i> Unduh PDF
+                </button>
+            </div>
+
+            <!-- Tree View Roadmap -->
+            <div class="relative wrap overflow-hidden p-2">
+                <!-- Decorative Line -->
+                <div class="absolute border-opacity-20 border-gray-400 h-full border-l-2 left-6 md:left-10 top-0 hidden md:block"></div>
+
+                <!-- Year 1 -->
+                <div class="mb-8 relative z-10">
+                    <div class="year-header cursor-pointer bg-white border border-gray-200 shadow-sm rounded-2xl p-5 flex items-center justify-between hover:border-primary transition-colors group">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-primary text-white font-bold flex items-center justify-center mr-6 shadow-md shadow-primary/30 z-10 flex-shrink-0">T1</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-dark">Tahun 1: Fondasi Basic & Logika</h3>
+                                <p class="text-gray-500 text-sm">Semester 1 & 2 • Pengenalan konsep IT dan dasar logika.</p>
+                            </div>
+                        </div>
+                        <i class="ph-bold ph-caret-down text-gray-400 group-hover:text-primary transition-colors chevron-icon transform rotate-180"></i>
+                    </div>
+                    
+                    <div class="mt-4 pl-4 md:pl-20 py-2 space-y-4">
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm ml-4 border-l-4 border-l-secondary">
+                            <h4 class="font-bold text-dark mb-2">Mata Kuliah Kunci:</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-1 mb-4">
+                                <li>Algoritma & Pemrograman Dasar</li>
+                                <li>Pengantar Bisnis & Manajemen</li>
+                                <li>Matematika Diskrit</li>
+                                <li>Pengantar Sistem Informasi</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="flex items-center text-xs font-medium bg-gray-100 text-gray-700 px-2 py-1 rounded">
+                                    <i class="ph-fill ph-code-block mr-1 text-primary"></i> Basic Logic
+                                </span>
+                                <span class="flex items-center text-xs font-medium bg-gray-100 text-gray-700 px-2 py-1 rounded">
+                                    <i class="ph-fill ph-python-logo mr-1 text-primary"></i> Python (Intro)
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Year 2 -->
+                <div class="mb-8 relative z-10">
+                    <div class="year-header cursor-pointer bg-white border border-gray-200 shadow-sm rounded-2xl p-5 flex items-center justify-between hover:border-primary transition-colors group">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-primary text-white font-bold flex items-center justify-center mr-6 shadow-md shadow-primary/30 z-10 flex-shrink-0">T2</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-dark">Tahun 2: Eksplorasi & Database</h3>
+                                <p class="text-gray-500 text-sm">Semester 3 & 4 • Peminatan sistem dan pengolahan data riil.</p>
+                            </div>
+                        </div>
+                        <i class="ph-bold ph-caret-down text-gray-400 group-hover:text-primary transition-colors chevron-icon"></i>
+                    </div>
+                    
+                    <!-- Initially hidden -->
+                    <div class="mt-4 pl-4 md:pl-20 py-2 space-y-4 hidden">
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm ml-4 border-l-4 border-l-secondary">
+                            <h4 class="font-bold text-dark mb-2">Mata Kuliah Kunci:</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-1 mb-4">
+                                <li>Sistem Basis Data (SQL)</li>
+                                <li>Analisis & Perancangan Sistem</li>
+                                <li>Pemrograman Web Dasar</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="flex items-center text-xs font-medium bg-gray-100 text-gray-700 px-2 py-1 rounded">
+                                    <i class="ph-fill ph-database mr-1 text-primary"></i> SQL
+                                </span>
+                                <span class="flex items-center text-xs font-medium bg-gray-100 text-gray-700 px-2 py-1 rounded">
+                                    <i class="ph-fill ph-file-html mr-1 text-primary"></i> HTML/CSS/JS
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Year 3 -->
+                <div class="mb-8 relative z-10">
+                    <div class="year-header cursor-pointer bg-white border border-gray-200 shadow-sm rounded-2xl p-5 flex items-center justify-between hover:border-primary transition-colors group">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-primary text-white font-bold flex items-center justify-center mr-6 shadow-md shadow-primary/30 z-10 flex-shrink-0">T3</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-dark">Tahun 3: Profesional & Proyek Akhir</h3>
+                                <p class="text-gray-500 text-sm">Semester 5 & 6 • Magang industri, pembuatan project, kolaborasi.</p>
+                            </div>
+                        </div>
+                        <i class="ph-bold ph-caret-down text-gray-400 group-hover:text-primary transition-colors chevron-icon"></i>
+                    </div>
+                    
+                    <div class="mt-4 pl-4 md:pl-20 py-2 space-y-4 hidden">
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm ml-4 border-l-4 border-l-secondary">
+                            <h4 class="font-bold text-dark mb-2">Fokus Utama:</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-1 mb-4">
+                                <li>Magang / Internship di Perusahaan</li>
+                                <li>Manajemen Proyek TI</li>
+                                <li>Data Mining / UI/UX Design (Pilihan)</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="flex items-center text-xs font-medium bg-gray-100 text-gray-700 px-2 py-1 rounded">
+                                    <i class="ph-fill ph-briefcase mr-1 text-primary"></i> Internship
+                                </span>
+                                <span class="flex items-center text-xs font-medium bg-gray-100 text-gray-700 px-2 py-1 rounded">
+                                    <i class="ph-fill ph-kanban mr-1 text-primary"></i> Agile/Scrum
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Year 4 -->
+                <div class="mb-8 relative z-10">
+                    <div class="year-header cursor-pointer bg-white border border-gray-200 shadow-sm rounded-2xl p-5 flex items-center justify-between hover:border-primary transition-colors group">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 rounded-full bg-primary text-white font-bold flex items-center justify-center mr-6 shadow-md shadow-primary/30 z-10 flex-shrink-0">T4</div>
+                            <div>
+                                <h3 class="text-xl font-bold text-dark">Tahun 4: Finalisasi & Persiapan Karir</h3>
+                                <p class="text-gray-500 text-sm">Semester 7 & 8 • Skripsi, Sertifikasi, dan Kelulusan.</p>
+                            </div>
+                        </div>
+                        <i class="ph-bold ph-caret-down text-gray-400 group-hover:text-primary transition-colors chevron-icon"></i>
+                    </div>
+                    
+                    <div class="mt-4 pl-4 md:pl-20 py-2 space-y-4 hidden">
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm ml-4 border-l-4 border-l-secondary">
+                            <h4 class="font-bold text-dark mb-2">Langkah Terakhir:</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-1 mb-4">
+                                <li>Proposal Skripsi & Tugas Akhir</li>
+                                <li>Seminar & Publikasi Jurnal</li>
+                                <li>Persiapan Portofolio dan Wawancara</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="flex items-center text-xs font-medium bg-gray-100 text-gray-700 px-2 py-1 rounded">
+                                    <i class="ph-fill ph-scroll mr-1 text-primary"></i> Skripsi
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-8 text-center">
+                <a href="campuses.html" class="inline-block bg-primary text-white px-8 py-4 rounded-full font-bold text-lg hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300">
+                    Cari Kampus dengan Jurusan Ini <i class="ph-bold ph-arrow-right ml-2"></i>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pilih.in - Temukan Jurusan Impian & Peta Jalan Karirmu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6d57f8',
+                        secondary: '#c1b7ff',
+                        bgcolor: '#f3f3f3',
+                        dark: '#1f2937'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-bgcolor min-h-screen flex flex-col antialiased">
+
+    <!-- Navbar -->
+    <nav class="glass-effect fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                    <i class="ph-fill ph-compass text-primary text-4xl mr-2"></i>
+                    <span class="font-bold text-2xl tracking-tight text-primary">Pilih.in</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Beranda</a>
+                    <a href="assessment.html" class="text-gray-600 hover:text-primary transition-colors">Tes Minat</a>
+                    <a href="roadmap.html" class="text-gray-600 hover:text-primary transition-colors">Roadmap</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">Tentang Kami</a>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="auth.html" class="text-gray-600 font-medium hover:text-primary transition-colors">Masuk</a>
+                    <a href="auth.html" class="bg-primary hover:bg-opacity-90 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-lg">Daftar</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary focus:outline-none p-2">
+                        <i class="ph ph-list text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-xl absolute w-full left-0">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="block px-3 py-2 rounded-md font-medium text-primary bg-secondary bg-opacity-20">Beranda</a>
+                <a href="assessment.html" class="block px-3 py-2 rounded-md font-medium text-gray-600 hover:text-primary hover:bg-gray-50">Tes Minat</a>
+                <a href="roadmap.html" class="block px-3 py-2 rounded-md font-medium text-gray-600 hover:text-primary hover:bg-gray-50">Roadmap</a>
+                <a href="#" class="block px-3 py-2 rounded-md font-medium text-gray-600 hover:text-primary hover:bg-gray-50">Tentang Kami</a>
+                <div class="pt-4 border-t border-gray-100 mt-4 flex flex-col gap-3">
+                    <a href="auth.html" class="text-center text-gray-600 font-medium py-2">Masuk</a>
+                    <a href="auth.html" class="text-center bg-primary text-white rounded-full py-2 font-medium">Daftar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="flex-grow pt-28 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <!-- decorative blobs -->
+            <div class="absolute top-0 left-10 w-72 h-72 bg-secondary rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+            <div class="absolute top-0 right-10 w-72 h-72 bg-primary rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+            
+            <div class="text-center max-w-4xl mx-auto mt-10 md:mt-20 relative z-10">
+                <span class="inline-block py-1 px-3 rounded-full bg-secondary bg-opacity-30 text-primary font-semibold text-sm mb-6 border border-secondary">Platform Rekomendasi Jurusan #1</span>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-dark tracking-tight leading-tight mb-6">
+                    Temukan Jurusan Impian & <span class="text-primary relative inline-block">Peta Jalan<svg class="absolute w-full h-3 -bottom-1 left-0 text-secondary opacity-70" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 5 Q 50 10 100 5" stroke="currentColor" stroke-width="8" fill="transparent"/></svg></span> Karirmu.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                    Jangan salah jurusan. Ikuti tes akurat kami dan dapatkan panduan semester demi semester untuk mencapai karir impianmu.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="assessment.html" class="w-full sm:w-auto bg-primary text-white px-8 py-4 rounded-full font-bold text-lg hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300 flex items-center justify-center">
+                        Mulai Tes Sekarang <i class="ph-bold ph-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#how" class="w-full sm:w-auto bg-white text-dark px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 border border-gray-200 transition-all duration-300 flex items-center justify-center">
+                        Pelajari Lebih Lanjut <i class="ph-bold ph-caret-down ml-2"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Problem & Solution Section -->
+            <div id="how" class="mt-32 max-w-5xl mx-auto">
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100 flex flex-col md:flex-row">
+                    <div class="p-10 md:w-1/2 bg-red-50/50">
+                        <div class="w-12 h-12 bg-red-100 text-red-500 rounded-xl flex items-center justify-center mb-6">
+                            <i class="ph-fill ph-warning-circle text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-dark">Masalah Sering Terjadi</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="ph-bold ph-x text-red-500 mt-1 mr-3 flex-shrink-0"></i>
+                                <span class="text-gray-600 font-medium">Bingung pilih jurusan karena banyak pilihan?</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ph-bold ph-x text-red-500 mt-1 mr-3 flex-shrink-0"></i>
+                                <span class="text-gray-600 font-medium">Takut prospek kerja suram setelah lulus?</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ph-bold ph-x text-red-500 mt-1 mr-3 flex-shrink-0"></i>
+                                <span class="text-gray-600 font-medium">Hanya ikut-ikutan teman tanpa tahu minat?</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-10 md:w-1/2 bg-primary/5">
+                        <div class="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center mb-6">
+                            <i class="ph-fill ph-check-circle text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-dark">Solusi dari Pilih.in</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="ph-bold ph-check text-primary mt-1 mr-3 flex-shrink-0"></i>
+                                <span class="text-gray-600 font-medium">Algoritma rekomendasi cerdas berbasis minat & kepribadian.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ph-bold ph-check text-primary mt-1 mr-3 flex-shrink-0"></i>
+                                <span class="text-gray-600 font-medium">Roadmap skill nyata yang dibutuhkan industri.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ph-bold ph-check text-primary mt-1 mr-3 flex-shrink-0"></i>
+                                <span class="text-gray-600 font-medium">Koneksi antara minat akademik dengan realita karir.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fitur Unggulan -->
+            <div class="mt-32 text-center">
+                <h2 class="text-3xl font-bold text-dark mb-4">Fitur Unggulan</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto mb-16">Semua hal yang kamu butuhkan untuk merencanakan masa depan pendidikanmu di satu tempat.</p>
+                
+                <div class="grid md:grid-cols-3 gap-8 text-left">
+                    <!-- Feature 1 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover-lift">
+                        <div class="w-14 h-14 bg-secondary bg-opacity-30 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="ph-duotone ph-brain text-4xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-dark">Tes Minat Bakat</h3>
+                        <p class="text-gray-500 leading-relaxed mb-6">Personalisasi tes psikologi singkat namun akurat untuk memetakan kepribadian dan minat belajarmu.</p>
+                        <a href="assessment.html" class="text-primary font-bold hover:underline flex items-center">Coba Tes <i class="ph-bold ph-arrow-right ml-1"></i></a>
+                    </div>
+                    
+                    <!-- Feature 2 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover-lift">
+                        <div class="w-14 h-14 bg-secondary bg-opacity-30 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="ph-duotone ph-map-trifold text-4xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-dark">Roadmap Interaktif</h3>
+                        <p class="text-gray-500 leading-relaxed mb-6">Lihat alur perjalanan belajarmu dari semester 1 hingga 8, lengkap dengan skill wajib yang perlu dikuasai.</p>
+                        <a href="roadmap.html" class="text-primary font-bold hover:underline flex items-center">Lihat Contoh <i class="ph-bold ph-arrow-right ml-1"></i></a>
+                    </div>
+                    
+                    <!-- Feature 3 -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover-lift">
+                        <div class="w-14 h-14 bg-secondary bg-opacity-30 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="ph-duotone ph-graduation-cap text-4xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-dark">Koneksi Kampus</h3>
+                        <p class="text-gray-500 leading-relaxed mb-6">Temukan universitas mana saja yang menawarkan jurusan rekomendasimu beserta estimasi biayanya.</p>
+                        <a href="campuses.html" class="text-primary font-bold hover:underline flex items-center">Cari Kampus <i class="ph-bold ph-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="mt-32 text-center pb-20">
+                <h2 class="text-3xl font-bold text-dark mb-16">Kata Mereka</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-left">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative">
+                        <i class="ph-fill ph-quotes text-5xl text-secondary opacity-30 absolute top-6 right-8"></i>
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">R</div>
+                            <div>
+                                <h4 class="font-bold text-dark">Risa Amelia</h4>
+                                <p class="text-sm text-gray-500">Maba Sistem Informasi</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 italic">"Tadinya aku bimbang antara Manajemen atau IT. Berkat tes di Pilih.in, aku yakin masuk SI dan terbantu banget dengan roadmap belajarnya!"</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative">
+                        <i class="ph-fill ph-quotes text-5xl text-secondary opacity-30 absolute top-6 right-8"></i>
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">D</div>
+                            <div>
+                                <h4 class="font-bold text-dark">Dimas Prayoga</h4>
+                                <p class="text-sm text-gray-500">Maba Ilmu Komunikasi</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 italic">"Sangat eye-opening! Aku ga nyangka kepribadianku cocok banget di Ilkom. UX-nya juga keren banget, warna ungunya cakep."</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative hidden lg:block">
+                        <i class="ph-fill ph-quotes text-5xl text-secondary opacity-30 absolute top-6 right-8"></i>
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">S</div>
+                            <div>
+                                <h4 class="font-bold text-dark">Sarah Wijaya</h4>
+                                <p class="text-sm text-gray-500">Mahasiswa Desain</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 italic">"Saya rekomendasikan ini buat adik kelas saya! Fitur pencarian kampus per-jurusan sangat memudahkan daripada cari manual satu-satu."</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <i class="ph-fill ph-compass text-secondary text-4xl mr-2"></i>
+                        <span class="font-bold text-2xl tracking-tight text-white">Pilih.in</span>
+                    </div>
+                    <p class="text-gray-400 max-w-sm mb-6">Membantu jutaan pelajar Indonesia menemukan jalur pendidikan terbaik yang sesuai dengan minat dan bakat mereka.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white"><i class="ph-fill ph-instagram-logo text-xl"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white"><i class="ph-fill ph-twitter-logo text-xl"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors text-white"><i class="ph-fill ph-tiktok-logo text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-white border-b-2 border-primary inline-block pb-1">Link Cepat</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors">Beranda</a></li>
+                        <li><a href="assessment.html" class="text-gray-400 hover:text-white transition-colors">Tes Minat Bakat</a></li>
+                        <li><a href="roadmap.html" class="text-gray-400 hover:text-white transition-colors">Eksplorasi Roadmap</a></li>
+                        <li><a href="campuses.html" class="text-gray-400 hover:text-white transition-colors">Direktori Kampus</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-6 text-white border-b-2 border-primary inline-block pb-1">Bantuan</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Tentang Kami</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Kebijakan Privasi</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 Pilih.in. Hak Cipta Dilindungi.</p>
+                <p class="mt-2 md:mt-0">Dibuat dengan <i class="ph-fill ph-heart text-red-500 mx-1"></i> di Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

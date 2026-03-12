@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tes Minat Bakat - Pilih.in</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6d57f8',
+                        secondary: '#c1b7ff',
+                        bgcolor: '#f3f3f3',
+                        dark: '#1f2937'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-bgcolor min-h-screen flex flex-col antialiased">
+
+    <!-- Simple Navbar for Assessment -->
+    <nav class="bg-white border-b border-gray-100 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center cursor-pointer" onclick="window.location.href='index.html'">
+                <i class="ph-fill ph-compass text-primary text-3xl mr-2"></i>
+                <span class="font-bold text-xl text-primary">Pilih.in</span>
+            </div>
+            <a href="index.html" class="text-gray-500 hover:text-red-500 flex items-center transition-colors">
+                <i class="ph-bold ph-x mr-1"></i> Keluar Tes
+            </a>
+        </div>
+    </nav>
+
+    <!-- Assessment Content -->
+    <main class="flex-grow flex items-center justify-center p-4 py-12">
+        <div class="max-w-2xl w-full">
+            
+            <!-- Progress & Intro -->
+            <div class="mb-8 text-center">
+                <h1 class="text-3xl font-bold text-dark mb-2">Tes Minat & Bakat</h1>
+                <p class="text-gray-500 mb-6">Jawab dengan jujur sesuai dengan apa yang kamu rasakan. Tidak ada jawaban yang salah.</p>
+                
+                <div class="flex justify-between text-sm text-gray-500 font-medium mb-2">
+                    <span>Progres: 20%</span>
+                    <span>Pertanyaan 2 dari 10</span>
+                </div>
+                <!-- Progress Bar -->
+                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                    <div class="bg-primary h-2.5 rounded-full transition-all duration-500" style="width: 20%"></div>
+                </div>
+            </div>
+
+            <!-- Question Card -->
+            <div class="bg-white rounded-3xl shadow-lg border border-gray-100 p-8 md:p-12">
+                <h2 class="text-2xl font-bold text-dark mb-8 text-center leading-relaxed">
+                    "Saya sangat menikmati menganalisis data, mencari pola, dan memecahkan masalah yang kompleks menggunakan logika."
+                </h2>
+
+                <div class="question-group space-y-3">
+                    <button class="mcq-option w-full p-4 rounded-xl border-2 border-gray-200 text-left font-medium text-gray-700 hover:border-primary hover:bg-primary/5 transition-all text-lg flex items-center justify-between group">
+                        Sangat Setuju <i class="ph-bold ph-check text-primary opacity-0 group-[.bg-primary]:opacity-100 group-[.bg-primary]:text-white"></i>
+                    </button>
+                    <button class="mcq-option w-full p-4 rounded-xl border-2 border-gray-200 text-left font-medium text-gray-700 hover:border-primary hover:bg-primary/5 transition-all text-lg flex items-center justify-between group">
+                        Setuju <i class="ph-bold ph-check text-primary opacity-0 group-[.bg-primary]:opacity-100 group-[.bg-primary]:text-white"></i>
+                    </button>
+                    <button class="mcq-option w-full p-4 rounded-xl border-2 border-primary bg-primary text-white text-left font-medium hover:border-primary transition-all text-lg flex items-center justify-between group">
+                        Netral <i class="ph-bold ph-check text-white opacity-100"></i>
+                    </button>
+                    <button class="mcq-option w-full p-4 rounded-xl border-2 border-gray-200 text-left font-medium text-gray-700 hover:border-primary hover:bg-primary/5 transition-all text-lg flex items-center justify-between group">
+                        Tidak Setuju <i class="ph-bold ph-check text-primary opacity-0 group-[.bg-primary]:opacity-100 group-[.bg-primary]:text-white"></i>
+                    </button>
+                    <button class="mcq-option w-full p-4 rounded-xl border-2 border-gray-200 text-left font-medium text-gray-700 hover:border-primary hover:bg-primary/5 transition-all text-lg flex items-center justify-between group">
+                        Sangat Tidak Setuju <i class="ph-bold ph-check text-primary opacity-0 group-[.bg-primary]:opacity-100 group-[.bg-primary]:text-white"></i>
+                    </button>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="mt-10 pt-8 border-t border-gray-100 flex justify-between items-center">
+                    <button class="text-gray-500 font-medium hover:text-primary transition-colors flex items-center px-4 py-2">
+                        <i class="ph-bold ph-arrow-left mr-2"></i> Sebelumnya
+                    </button>
+                    <button onclick="window.location.href='results.html'" class="bg-primary text-white px-8 py-3 rounded-full font-bold hover:bg-opacity-90 hover:shadow-lg transition-all flex items-center">
+                        Selanjutnya <i class="ph-bold ph-arrow-right ml-2"></i>
+                        <!-- if last question, use: Simpan & Lihat Hasil -->
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
